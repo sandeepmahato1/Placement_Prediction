@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>Student Placement Prediction</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<div class="container">
+    <h2>Student Placement Prediction</h2>
+    <form action="/predict" method="POST">
+
+        <label>CGPA</label>
+        <input type="number" step="0.01" name="cgpa" required placeholder="e.g. 8.5">
+
+        <label>Internships (count)</label>
+        <input type="number" step="1" name="internships" required placeholder="e.g. 2">
+
+        <label>Projects (count)</label>
+        <input type="number" step="1" name="projects" required placeholder="e.g. 3">
+
+        <label>Workshops / Certifications (count)</label>
+        <input type="number" step="1" name="workshops" required placeholder="e.g. 4">
+
+        <label>Aptitude Test Score</label>
+        <input type="number" step="0.01" name="aptitude" required placeholder="e.g. 85.5">
+
+        <label>Soft Skills Rating (e.g. 1-10)</label>
+        <input type="number" step="0.1" name="softskills" required placeholder="e.g. 7.5">
+
+        <label>Extracurricular Activities</label>
+        <select name="extracurricular">
+            <option value="Yes">Yes</option>
+            <option value="No" selected>No</option>
+        </select>
+
+        <label>Placement Training (attended?)</label>
+        <select name="training">
+            <option value="Yes">Yes</option>
+            <option value="No" selected>No</option>
+        </select>
+
+        <label>10th (SSC) Marks / Percentage</label>
+        <input type="number" step="0.01" name="ssc" required placeholder="e.g. 78.0">
+
+        <label>12th (HSC) Marks / Percentage</label>
+        <input type="number" step="0.01" name="hsc" required placeholder="e.g. 75.0">
+
+        <button type="submit">Predict Placement</button>
+    </form>
+</div>
+</body>
+</html>

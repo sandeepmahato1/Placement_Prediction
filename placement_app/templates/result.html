@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>Prediction Result</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<div class="container">
+    <h2>Prediction Result</h2>
+
+    {% if result == 1 %}
+        <h3 class="success">🎉 Student is likely to get PLACED!</h3>
+    {% else %}
+        <h3 class="fail">❌ Student is NOT likely to be placed.</h3>
+    {% endif %}
+
+    <p>Placement probability: <strong>{{ probability }}</strong></p>
+    <a href="/">Try another</a>
+</div>
+</body>
+</html>
